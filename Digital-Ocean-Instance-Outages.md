@@ -28,3 +28,10 @@ When we fixed the issues, we start the service:
 ```
 docker service scale lunie-script-runner_caddy=1
 ```
+
+You want to just restart the service:
+
+```
+docker service scale lunie-script-runner_caddy=0
+docker service scale lunie-script-runner_caddy=1
+```
